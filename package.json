@@ -66,8 +66,8 @@
   },
   "homepage": "https://github.com/golba98/SyncroEdit#readme",
   "dependencies": {
-    "dompurify": "3.4.17",
-    "hono": "^4.13.13",
+    "dompurify": "3.5.0",
+    "hono": "^4.13.16",
     "idb-keyval": "^6.3.0",
     "quill": "2.0.2",
     "y-protocols": "^1.0.7",
@@ -86,7 +86,7 @@
     "jest": "^30.5.2",
     "jest-environment-jsdom": "^30.5.2",
     "prettier": "^3.9.10",
-    "wrangler": "^4.151.0"
+    "wrangler": "^4.173.0"
   },
   "overrides": {
     "js-yaml": "4.3.2"
