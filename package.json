@@ -67,7 +67,7 @@
   "homepage": "https://github.com/golba98/SyncroEdit#readme",
   "dependencies": {
     "dompurify": "3.4.17",
-    "hono": "^4.13.13",
+    "hono": "^5.0.1",
     "idb-keyval": "^6.3.0",
     "quill": "2.0.2",
     "y-protocols": "^1.0.7",
